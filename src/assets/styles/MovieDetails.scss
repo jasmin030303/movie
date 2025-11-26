@@ -1,0 +1,26 @@
+#movieDetails {
+  padding: 20px 0;
+  .movieDetails {
+    background: 4px 5px 55px 42px rgba(128, 71, 146, 0.2);
+    -moz-box-shadow: 4px 5px 55px 42px rgba(128, 71, 146, 0.2);
+    box-shadow: 4px 5px 55px 42px rgba(128, 71, 146, 0.2);
+    animation: bottom 3s alternate ease-in-out;
+
+    &--block {
+      &__link {
+        a {
+          width: 35px;
+          height: 35px;
+          border-radius: 20px;
+          background: black;
+        }
+      }
+    }
+  }
+}
+
+@keyframes bottom {
+  20% {
+    transform: translateX(1500px);
+  }
+}

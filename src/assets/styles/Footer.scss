@@ -1,0 +1,52 @@
+#footer {
+  padding: 60px ;
+  background: #032541;
+  .footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    &--teg {
+      display: flex;
+      align-items: flex-end;
+      flex-direction: column;
+      gap: 40px;
+      button {
+        width: 250px;
+        height: 39px;
+        border-radius: 4px;
+        color: blue;
+        font-weight: 600;
+      }
+    }
+    &--card {
+      display: flex;
+      align-items: start;
+      flex-direction: column;
+      gap: 10px;
+    }
+    &--block {
+      display: flex;
+      align-items: start;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    &--link {
+      display: flex;
+      align-items: start;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    &--image {
+      display: flex;
+      align-items: start;
+      flex-direction: column;
+      gap: 10px;
+    }
+    a {
+      color: white;
+    }
+  }
+}

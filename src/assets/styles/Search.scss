@@ -1,0 +1,8 @@
+#popular{
+    padding: 20px 0;
+    .popular{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+}

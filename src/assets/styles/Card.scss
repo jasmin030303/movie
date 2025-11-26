@@ -1,0 +1,97 @@
+.popular--block {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+
+  &__card {
+    width: 300px;
+    height: 500px;
+    border: 3px solid black;
+    border-radius: 20px;
+    text-align: center;
+    background: rgba(169, 167, 167, 0.87);
+    animation: mig 5s infinite;
+    h2 {
+      margin-top: 20px;
+      font-weight: 500;
+      font-size: 19px;
+    }
+    h3 {
+      font-size: 19px;
+      font-weight: 400;
+      margin-top: 20px;
+    }
+    img {
+      width: 299px;
+      height: 300px;
+      border-top-right-radius: 20px;
+      border-top-left-radius: 20px;
+      // animation: mig 6s infinite;
+      object-fit: contain;
+    }
+    h4 {
+      width: 40px;
+      height: 40px;
+      border-radius: 40px;
+      border: 2px solid black;
+      span {
+        text-align: center;
+        padding-top: 20px;
+      }
+    }
+    &--link {
+      animation: link 2s linear infinite;
+    }
+  }
+}
+
+@keyframes link {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes card {
+  0%,
+  100% {
+    transform: translateY(-20px);
+    // opacity: 0;
+  }
+  50% {
+    transform: translateY(0px);
+    // opacity: 1;
+  }
+}
+
+@keyframes mig {
+  0%,
+  10% {
+    background: blueviolet;
+    width: 300px;
+  }
+  10%,
+  20% {
+    background: blue;
+    width: 400px;
+  }
+  20%,
+  30% {
+    background: greenyellow;
+    width: 400px;
+  }
+  30%,
+  40% {
+    background: palevioletred;
+    width: 500px;
+  }
+  40%,
+  50% {
+    background: red;
+    width: 600px;
+  }
+}

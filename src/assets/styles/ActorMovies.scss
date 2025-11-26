@@ -1,0 +1,27 @@
+#actorMovies {
+  padding: 5px 0;
+  .container {
+    overflow: hidden;
+    .actorMovies {
+      display: flex;
+      align-items: start;
+      gap: 20px;
+      overflow: scroll;
+      width: 900px;
+      height: 300px;
+      &--block {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        h2 {
+          font-weight: 200;
+          font-size: 17px;
+        }
+        img {
+          width: 150px;
+          object-fit: contain;
+        }
+      }
+    }
+  }
+}

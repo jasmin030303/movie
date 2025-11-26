@@ -1,0 +1,37 @@
+#actors {
+  margin: 40px 0;
+  .actors {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 30px;
+    overflow-x: scroll;
+    &--card {
+      display: flex;
+      align-self: center;
+      justify-content: center;
+      text-align: center;
+      flex-direction: column;
+      width: 270;
+      height: 370px;
+      img {
+        width: 270px;
+        height: 310px;
+        object-fit: contain;
+        border-radius: 70px 70px 0 0;
+        transition: 3s;
+        animation: right 3s alternate ease-in-out;
+      }
+    }
+  }
+}
+@keyframes left {
+  100% {
+    transform: translateY(30px);
+  }
+}
+@keyframes right {
+  50% {
+    transform: translateY(30px);
+  }
+}
